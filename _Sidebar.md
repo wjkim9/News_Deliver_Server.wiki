@@ -28,8 +28,5 @@
   ### 🌐 글로벌 영역
   - [🟩 Kakao (Global)](Global-Kakao)
   - [📰 News](Global-News)
-  - [🧠 NewsMonitoring](Global-NewsMonitoring)
   - [🔑 OAuth2](Global-OAuth2)
   - [🟥 Redis](Global-Redis)
-  - [📦 ResponseObject](Global-ResponseObject)
-  - [🕓 Scheduler](Global-Scheduler)

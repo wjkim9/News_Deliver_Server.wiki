@@ -26,8 +26,6 @@
   - [🟣 Mypage](Domain-Mypage)
 
   ### 🌐 글로벌 영역
-  - [⚙️ Config](Global-Config)
-  - [🚨 Exception](Global-Exception)
   - [🔐 JWT](Global-JWT)
   - [🟩 Kakao (Global)](Global-Kakao)
   - [📰 News](Global-News)

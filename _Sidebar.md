@@ -26,7 +26,6 @@
   - [🟣 Mypage](Domain-Mypage)
 
   ### 🌐 글로벌 영역
-  - [🔐 JWT](Global-JWT)
   - [🟩 Kakao (Global)](Global-Kakao)
   - [📰 News](Global-News)
   - [🧠 NewsMonitoring](Global-NewsMonitoring)

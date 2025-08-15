@@ -23,9 +23,7 @@
   ### 🧩 도메인 문서
   - [🔹 Auth](Domain-Auth)
   - [🔸 HotTopic](Domain-HotTopic)
-  - [🟢 Kakao](Domain-Kakao)
   - [🟣 Mypage](Domain-Mypage)
-  - [🔴 SubServices](Domain-SubServices)
 
   ### 🌐 글로벌 영역
   - [⚙️ Config](Global-Config)

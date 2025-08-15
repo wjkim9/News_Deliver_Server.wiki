@@ -15,8 +15,7 @@
   - [💾 RDS](Tech-RDS)
   - [🚀 Redis](Tech-Redis)
   - [🐳 Docker](Tech-Docker)
-  - [📮 Postman](Tech-Postman)
-  - [📊 Grafana](Tech-Grafana)
+
 ---
 
 ## 🔧 기능구현

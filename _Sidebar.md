@@ -17,7 +17,6 @@
   - [🐳 Docker](Tech-Docker)
   - [📮 Postman](Tech-Postman)
   - [📊 Grafana](Tech-Grafana)
-- [📌 트러블슈팅](트러블슈팅)
 ---
 
 ## 🔧 기능구현

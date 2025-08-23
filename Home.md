@@ -80,16 +80,3 @@ KakaoTalk으로 배달하는 나만의 맞춤형 최신 뉴스 배달 서비스
 - Kakao Developers: [[카카오 개발자 문서](https://developers.kakao.com/)](https://developers.kakao.com/)
 ---
 
-## 최근 업데이트
-
-- 2025.07.05 :
-  - 🔹 초기 프로젝트 생성 및 GitHub 업로드
-  - 🔹 `application.properties` 프로필(dev/prod) 분리
-  - 🔹 예외 처리 시스템 구축 (GlobalExceptionHandler 등)
-  - 🔹 공통 응답 객체 클래스(Global Response) 구현
-  - 🔹 DB 연결 임시 해제로 초기 버그 대응
-  - 🔹 `.env` 파일 구현 (보안상 비공개, 공유 예정)
-- 2025.07.03 : 팀 구성 및 역할 분담 회의 진행  
-- 2025.07.01 : 프로젝트 기획 시작
-
----

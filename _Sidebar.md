@@ -4,7 +4,6 @@
 - [🛠 Development Guide](Development-Guide)
 - [🗂 ERD 다이어그램](ERD-다이어그램)
 - [📋 Ground Rule](Ground-Rule)
-- [🗒 Service Planning](Service‐Planning)
 - [🧑‍💻 회의](회의)
 - [⚙️ 기술스택](기술스택)
   - [🌱 Spring Batch](Tech-SpringBatch)
